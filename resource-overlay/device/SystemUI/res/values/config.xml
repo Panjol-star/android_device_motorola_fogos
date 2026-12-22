@@ -26,6 +26,4 @@
     <!--  Flag to turn on the rendering of the above path or not  -->
     <bool name="config_enableDisplayCutoutProtection">true</bool>
 
-    <!-- The CPU temperature sensor path -->
-    <string name="config_cpuTempSensor" translatable="false">/sys/class/thermal/thermal_zone34/temp</string>
 </resources>
